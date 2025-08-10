@@ -1,0 +1,274 @@
+SIMULATED VIEWING SESSION DATA COLLECTION
+
+SESSION 1: SARAH - Mobile Commuter
+Device: iPhone 14, 4G connection transitioning to subway WiFi
+Content: 15-minute educational video about digital marketing
+Duration: 18 minutes (including interruptions)
+
+Behavioral Observations:
+- [0:00] Starts video on 4G, automatically begins at 720p
+- [2:30] Enters subway tunnel, connection drops, video buffers for 8 seconds
+- [2:38] Connects to subway WiFi, video resumes at 480p
+- [2:45] Manually adjusts quality to 720p, says "Why did it go down to potato quality?"
+- [5:20] Pauses video to respond to text message
+- [6:45] Resumes, video jumps back 10 seconds, Sarah appears confused
+- [8:00] WiFi signal weakens, frequent buffering every 30-40 seconds
+- [10:15] Switches to cellular hotspot, immediate improvement
+- [12:00] Gets distracted by notification, accidentally taps forward 30 seconds
+- [12:05] Uses scrubber to go back, overshoots by 45 seconds, shows frustration
+- [15:30] Video ends, auto-plays next video she didn't want
+
+Critical Incidents:
+- Network transition caused quality drop and confusion
+- Seek functionality was imprecise and frustrating
+- Unwanted autoplay interrupted her intended viewing
+
+Direct Quotes:
+"Why does it keep changing quality on me?"
+"I just want to go back like 20 seconds, not 2 minutes"
+"No, I don't want to watch this next thing!"
+
+SESSION 2: MARCUS - Gaming Enthusiast
+Device: High-end PC, Chrome browser, fiber connection
+Content: 2-hour gaming stream with chat
+Duration: 2 hours 15 minutes
+
+Behavioral Observations:
+- [0:00] Immediately switches to 1080p60fps, opens in theater mode
+- [0:30] Adjusts volume to 75%, enables closed captions for strategy callouts
+- [15:00] Opens chat in separate window, multitasks effectively
+- [32:00] Brief buffering occurs, Marcus immediately checks network speed
+- [32:30] Refreshes page when buffering persists, loses place in stream
+- [45:00] Uses keyboard shortcuts for volume and fullscreen consistently
+- [1:20:00] Stream quality drops to 720p during high-action sequence
+- [1:20:30] Manually forces 1080p back, accepts occasional buffering
+- [1:45:00] Uses picture-in-picture while checking game stats
+- [2:00:00] Extends viewing session due to engaging content
+
+Critical Incidents:
+- Page refresh lost his place in live content
+- Quality auto-adjustment during crucial gaming moments
+- PiP functionality worked well and enhanced experience
+
+Direct Quotes:
+"I'd rather have it buffer than look like garbage"
+"Why can't it remember where I was in the stream?"
+"The keyboard shortcuts are clutch"
+
+SESSION 3: ELENA - Working Parent
+Device: iPad, home WiFi (congested during kids' online classes)
+Content: 45-minute TV episode, interrupted multiple times
+Duration: 1 hour 20 minutes total
+
+Behavioral Observations:
+- [0:00] Starts episode, receives call 3 minutes in
+- [0:03] Pauses video, takes 15-minute call
+- [0:18] Returns, video has timed out, needs to restart
+- [0:20] Remembers approximate timestamp, uses chapter markers
+- [0:25] Kids join network for school, video quality drops noticeably
+- [0:30] Continues watching at lower quality to avoid interrupting kids
+- [0:45] Pauses again for household interruption
+- [0:47] Returns after 8 minutes, video maintained session
+- [1:00] Network congestion clears, quality improves automatically
+- [1:10] Uses AirPlay to continue on Apple TV
+- [1:15] Struggles with syncing between devices
+- [1:35] Completes episode on TV
+
+Critical Incidents:
+- Session timeout caused restart frustration
+- Device switching was problematic
+- Quality adaptation worked but communication was unclear
+
+Direct Quotes:
+"Why did I have to start over? I was only gone for a few minutes"
+"I wish it would tell me it's adjusting for my kids' school"
+"How do I get this to continue where I left off on the TV?"
+
+SESSION 4: DAVID - Senior Executive
+Device: iPad Pro, corporate WiFi and mobile hotspot
+Content: 30-minute business documentary
+Duration: 35 minutes
+
+Behavioral Observations:
+- [0:00] Starts video in portrait mode, rotates to landscape
+- [0:05] Interface elements too small, pinches to zoom on controls
+- [0:10] Accidentally triggers scrub bar while trying to adjust volume
+- [0:12] Video jumps ahead 5 minutes, appears frustrated
+- [0:15] Uses undo gesture which isn't available, tries back button
+- [0:18] Manually scrubs back, imprecise control causes multiple attempts
+- [0:25] Switches to mobile hotspot due to corporate WiFi restrictions
+- [0:27] Video briefly pauses for buffer, David thinks iPad is broken
+- [0:30] Enables captions for noisy environment
+- [0:35] Completes video, doesn't interact with suggested content
+
+Critical Incidents:
+- Accidental scrub navigation due to small touch targets
+- Lack of undo functionality caused frustration
+- Unclear buffering indicators caused device confusion
+
+Direct Quotes:
+"These buttons are too small for my fingers"
+"How do I undo that? There should be an undo"
+"Is this thing broken? It just stopped"
+
+SESSION 5: ZARA - Content Creator
+Device: MacBook Pro, high-speed WiFi, Chrome browser
+Content: 25-minute creative tutorial in 4K
+Duration: 28 minutes
+
+Behavioral Observations:
+- [0:00] Immediately switches to 4K, enables stats for nerds
+- [0:02] Notices bitrate fluctuations, monitors throughout session
+- [0:08] Uses frame-by-frame stepping to analyze techniques
+- [0:15] Takes screenshots using built-in functionality
+- [0:20] Adjusts playback speed to 1.25x for efficiency
+- [0:22] Slows back to 1x for detailed demonstration
+- [0:25] Uses keyboard shortcuts exclusively for navigation
+- [0:28] Bookmarks specific timestamps for reference
+
+Critical Incidents:
+- Advanced playback controls met professional needs
+- Frame-by-frame functionality was essential
+- Speed controls enhanced learning efficiency
+
+Direct Quotes:
+"Perfect, I can see exactly how they did that transition"
+"The quality is consistent, no compression artifacts"
+"Love that I can bookmark these specific moments"
+
+SESSION 6: RAJESH - International Student
+Device: Mid-range Android phone, shared dormitory WiFi
+Content: 90-minute lecture video
+Duration: 95 minutes
+
+Behavioral Observations:
+- [0:00] Starts at 480p due to bandwidth limitations
+- [0:05] Enables data saver mode, quality drops to 360p
+- [0:10] Uses audio-only mode during network congestion
+- [0:30] Downloads video for offline viewing during better connection
+- [0:35] Switches to downloaded version, significant quality improvement
+- [0:45] Uses 1.5x speed to catch up on time
+- [1:00] Pauses frequently to take notes
+- [1:15] Battery warning appears, enables power saving mode
+- [1:20] Video dims automatically, brightness manually adjusted
+- [1:30] Completes lecture, deletes downloaded file to save space
+
+Critical Incidents:
+- Offline download feature was essential for his usage
+- Battery optimization features helped complete session
+- Data saver mode enabled viewing within limitations
+
+Direct Quotes:
+"Download saved my data allowance this month"
+"Audio-only is actually fine for most lectures"
+"Good thing it reminded me about battery"
+
+SESSION 7: MARIA - Senior Citizen
+Device: Older iPad, basic home broadband
+Content: 60-minute documentary
+Duration: 75 minutes (including learning curve)
+
+Behavioral Observations:
+- [0:00] Takes 3 minutes to locate play button and understand interface
+- [0:03] Volume too low, spends 2 minutes finding volume control
+- [0:05] Accidentally enables captions, doesn't know how to disable
+- [0:08] Decides captions are helpful, continues with them on
+- [0:15] Video briefly buffers, Maria thinks she broke something
+- [0:16] Calls grandson for help, he explains it's normal
+- [0:20] Continues watching, gains confidence with interface
+- [0:45] Successfully pauses for bathroom break
+- [0:50] Resumes successfully, pleased with progress
+- [1:00] Tries to replay favorite section, struggles with seek bar
+- [1:05] Eventually succeeds with grandson's phone guidance
+- [1:15] Completes documentary, very satisfied with experience
+
+Critical Incidents:
+- Interface complexity initially overwhelming
+- Captions accidentally enabled but became appreciated feature
+- Seek functionality required external help to understand
+
+Direct Quotes:
+"Where is the volume button? Everything is so small"
+"Oh, these words on screen are actually helpful"
+"I wish there was a simple way to watch that part again"
+
+SESSION 8: ALEX - Rural Resident
+Device: Laptop, satellite internet (variable 5-25Mbps)
+Content: 40-minute entertainment video
+Duration: 50 minutes due to connection issues
+
+Behavioral Observations:
+- [0:00] Starts at 720p, immediately drops to 480p due to bandwidth
+- [0:05] Manually sets to 360p for stable viewing
+- [0:15] Connection spike allows brief 720p viewing
+- [0:18] Returns to 480p as household uses more bandwidth
+- [0:25] Preloads next 10 minutes during stable connection period
+- [0:35] Benefits from preloading during connection drop
+- [0:40] Enables bandwidth monitoring overlay
+- [0:45] Pauses during poor connection, waits for improvement
+- [0:50] Resumes when satellite connection stabilizes
+- [1:00] Uses download feature for future offline viewing
+
+Critical Incidents:
+- Preloading feature helped maintain viewing experience
+- Manual quality control was essential
+- Bandwidth monitoring helped inform decisions
+
+Direct Quotes:
+"I need to outsmart my connection, not fight it"
+"Preloading is a lifesaver out here"
+"Wish I could set a bandwidth budget for streaming"
+
+SESSION 9: JENNIFER - Fitness Enthusiast
+Device: iPhone 13, gym WiFi and mobile data
+Content: 30-minute workout video
+Duration: 32 minutes
+
+Behavioral Observations:
+- [0:00] Uses phone holder on treadmill, starts workout video
+- [0:02] Increases volume due to gym noise
+- [0:05] Enables captions for noisy environment
+- [0:10] Uses tap gestures to pause/play while running
+- [0:15] Gym WiFi drops, seamlessly switches to cellular
+- [0:17] Quality maintained during network transition
+- [0:22] Uses voice commands for volume adjustment
+- [0:25] Screen timeout occurs, quickly taps to reactivate
+- [0:28] Accidentally triggers skip ahead with sweat-wet fingers
+- [0:30] Completes workout, appreciates hands-free features
+
+Critical Incidents:
+- Network transition handled smoothly during exercise
+- Touch sensitivity issues with wet fingers
+- Voice commands proved valuable for hands-free control
+
+Direct Quotes:
+"Perfect, it switched networks without me noticing"
+"Voice control is essential when I'm sweating"
+"Ugh, my wet fingers keep making it skip around"
+
+SESSION 10: KEVIN - Night Shift Worker
+Device: Android phone, work WiFi with restrictions
+Content: 45-minute comedy series episode
+Duration: 48 minutes
+
+Behavioral Observations:
+- [0:00] Starts video at 2 AM, uses night mode automatically
+- [0:02] Reduces brightness manually for dark environment
+- [0:05] Enables captions due to low volume requirements
+- [0:10] Work WiFi blocks high-resolution streaming
+- [0:12] Accepts 480p limitation rather than use mobile data
+- [0:20] Uses sleep timer feature for 30-minute auto-stop
+- [0:25] Extends timer when episode gets engaging
+- [0:35] Pauses for work rounds, video maintains session
+- [0:40] Returns to complete episode
+- [0:45] Uses picture-in-picture for multitasking with work apps
+
+Critical Incidents:
+- Network restrictions required quality compromises
+- Sleep timer feature enhanced night viewing experience
+- PiP mode enabled multitasking during work
+
+Direct Quotes:
+"Night mode makes this much better for dark shifts"
+"Sleep timer is perfect for work breaks"
+"Love that I can keep it playing while I check my emails"

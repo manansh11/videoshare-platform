@@ -1,0 +1,63 @@
+VIDEO PLAYBACK EXPERIENCE QUALITATIVE RESEARCH DESIGN
+
+RESEARCH QUESTION: "What technical and interface factors impact user satisfaction during video consumption?"
+
+METHODOLOGY:
+1. Behavioral Observation with Think-Aloud Protocol
+   - Observe natural viewing behaviors in real-time
+   - Capture immediate reactions to technical issues
+   - Document interaction patterns with player controls
+
+2. Critical Incident Technique
+   - Focus on specific moments of frustration or satisfaction
+   - Deep dive into technical failure points
+   - Analyze recovery behaviors after interruptions
+
+3. Semi-Structured User Interviews
+   - Explore underlying motivations and expectations
+   - Understand context of video consumption habits
+   - Probe satisfaction drivers and pain points
+
+RESEARCH INSTRUMENTS:
+
+A. Observation Protocol:
+   - Pre-session device/network setup documentation
+   - Real-time behavior coding sheet
+   - Technical performance metrics tracking
+   - User interaction logs with timestamps
+
+B. Critical Incident Interview Guide:
+   - "Tell me about a time when video playback frustrated you"
+   - "What was happening technically when this occurred?"
+   - "How did you try to resolve it?"
+   - "What would have made that experience better?"
+
+C. Semi-Structured Interview Topics:
+   - Video consumption habits and preferences
+   - Device and platform usage patterns
+   - Technical expectations and tolerance levels
+   - Player control preferences and usage
+   - Quality vs. performance trade-off preferences
+
+PARTICIPANT RECRUITMENT CRITERIA:
+- Active video viewers (minimum 5 hours/week)
+- Mix of casual and heavy users
+- Diverse device usage (mobile, tablet, desktop, TV)
+- Varied network conditions (high-speed, mobile, limited bandwidth)
+- Different content preferences (live, on-demand, short-form, long-form)
+- Age range: 18-65
+- Geographic diversity for network variation
+
+SAMPLING APPROACH:
+Maximum variation sampling to capture diverse experiences:
+- Device preferences
+- Network environments
+- Usage intensity
+- Technical proficiency levels
+- Content consumption patterns
+
+DATA COLLECTION TIMELINE:
+- Phase 1: Observation sessions (45-60 minutes each)
+- Phase 2: Critical incident interviews (30 minutes each)  
+- Phase 3: Follow-up interviews (20 minutes each)
+- Immediate post-session voice memos for researcher reflexivity

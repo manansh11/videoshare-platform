@@ -1,0 +1,91 @@
+PARTICIPANT PERSONAS - VIDEO PLAYBACK EXPERIENCE STUDY
+
+PERSONA 1: SARAH - Mobile Commuter
+- Age: 28, Marketing Professional
+- Primary Device: iPhone 14, Samsung Galaxy Tab
+- Network: 4G/5G mobile, public WiFi
+- Usage: 8-10 hours/week, mainly during commute and lunch breaks
+- Content: Short-form videos, news clips, educational content
+- Technical Proficiency: Moderate
+- Key Context: Frequently switches between cellular and WiFi, expects seamless transitions
+
+PERSONA 2: MARCUS - Gaming Enthusiast  
+- Age: 22, College Student
+- Primary Device: High-end PC, gaming laptop
+- Network: High-speed fiber (1Gbps), occasionally campus WiFi
+- Usage: 15-20 hours/week, gaming streams, tutorials, reviews
+- Content: Live streams, long-form gaming content, 4K preferred
+- Technical Proficiency: High
+- Key Context: Quality-focused, willing to wait for higher resolution
+
+PERSONA 3: ELENA - Working Parent
+- Age: 35, Remote Worker
+- Primary Device: iPad, shared family laptop
+- Network: Home broadband (50Mbps), often congested during peak hours
+- Usage: 6-8 hours/week, evenings and weekends
+- Content: Movies, TV series, kids content
+- Technical Proficiency: Low-moderate
+- Key Context: Interrupted viewing sessions, needs easy resume functionality
+
+PERSONA 4: DAVID - Senior Executive
+- Age: 52, Business Executive
+- Primary Device: iPad Pro, iPhone 13 Pro
+- Network: Corporate WiFi, mobile hotspot during travel
+- Usage: 4-6 hours/week, mainly news and business content
+- Content: News videos, documentaries, business presentations
+- Technical Proficiency: Low
+- Key Context: Values reliability over features, travels frequently
+
+PERSONA 5: ZARA - Content Creator
+- Age: 24, Freelance Video Editor
+- Primary Device: MacBook Pro, iPhone 12
+- Network: High-speed home WiFi, varies during client visits
+- Usage: 12-15 hours/week, research and entertainment
+- Content: Creative content, tutorials, industry news
+- Technical Proficiency: High
+- Key Context: Notices quality issues immediately, expects professional-grade experience
+
+PERSONA 6: RAJESH - International Student
+- Age: 26, Graduate Student
+- Primary Device: Mid-range Android phone, borrowed laptop
+- Network: Shared dormitory WiFi, limited mobile data plan
+- Usage: 10-12 hours/week, educational and entertainment
+- Content: Lectures, entertainment videos from home country
+- Technical Proficiency: Moderate
+- Key Context: Data-conscious, needs efficient streaming options
+
+PERSONA 7: MARIA - Senior Citizen
+- Age: 67, Retired Teacher
+- Primary Device: iPad (older model), smart TV
+- Network: Basic home broadband (25Mbps)
+- Usage: 8-10 hours/week, mainly educational and news content
+- Content: Documentaries, news, educational videos
+- Technical Proficiency: Low
+- Key Context: Prefers simple interfaces, struggles with technical issues
+
+PERSONA 8: ALEX - Rural Resident
+- Age: 31, Remote Freelancer
+- Primary Device: Laptop, Android tablet
+- Network: Satellite internet (inconsistent speeds 5-25Mbps)
+- Usage: 6-8 hours/week, entertainment and work-related
+- Content: Mixed content, prefers downloadable options
+- Technical Proficiency: Moderate-high
+- Key Context: Bandwidth limitations, values adaptive streaming
+
+PERSONA 9: JENNIFER - Fitness Enthusiast
+- Age: 29, Personal Trainer
+- Primary Device: iPhone 13, iPad Mini
+- Network: Gym WiFi, mobile data, home broadband
+- Usage: 5-7 hours/week, workout videos and wellness content
+- Content: Fitness videos, motivational content, tutorials
+- Technical Proficiency: Moderate
+- Key Context: Watches while exercising, needs hands-free controls
+
+PERSONA 10: KEVIN - Night Shift Worker
+- Age: 33, Security Guard
+- Primary Device: Android phone, Windows laptop
+- Network: Work WiFi (restricted), mobile data
+- Usage: 12-14 hours/week, overnight viewing during breaks
+- Content: Entertainment series, comedy, podcasts with video
+- Technical Proficiency: Moderate
+- Key Context: Low-light viewing, needs volume controls and captions
